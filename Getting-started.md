@@ -12,4 +12,4 @@ Your server must run one of these server softwares:
 
 After you placed the jar file into the `plugins` folder at your server, I recommend restarting your server.
 
-Continue reading this for the config documentation.
+Continue reading the [Configuration wiki](https://github.com/LachCrafter/LachShield/wiki/Configuration) for the config documentation.

@@ -9,8 +9,38 @@ The configuration may look something like this:
 # We use minimessages and the colourformat.
 # Learn more here: https://docs.advntr.dev/minimessage/format.html
 
-max_accounts_per_ip: 3
-kick_message: "<red>You have too many accounts on the server!"
+# Ip limit
+ip_limit:
+  enabled: true
+  max_accounts_per_ip: 3
+  kick_message: "<red>>You have reached the account limit on the server!"
+
+# PreventNetherRoof
+prevent_nether_roof:
+  enabled: false
+  warning_message: "<red>You cannot enter the Nether roof!"
+
+# Broadcast messages
+broadcast:
+  prefix: "<dark_aqua>[<red>Broadcast<dark_aqua>]" # remove the text for no prefix
+  messagecolour: "<gold>"
+
+# Kick AFK players after some minutes
+afk:
+  enabled: false
+  afk_timeout_minutes: 15
+  kick_message: "<red>You have been disconnected for AFK."
+
+# Avoids other players to see some player data through hacks.
+obfuscate-player-data:
+  enabled: false
+  to-obfuscate:
+    health: true
+    ping: true
+    stackSize: true
+    durability: true
+    difficulty: true
+    onGround: true
 ```
 
 As stated in the header of the config, we use the MiniMessage format, you can learn more about that at the official [minimessage documentation](https://docs.advntr.dev/minimessage/format.html).

@@ -6,35 +6,40 @@ The configuration may look something like this:
 
 ```yaml
 # LachShield config
-# We use minimessages and the colourformat.
-# Learn more here: https://docs.advntr.dev/minimessage/format.html
+# We use MiniMessages and the color format.
+# Learn more about the syntax here: https://docs.advntr.dev/minimessage/format.html
+
+# messsages
+messages:
+  noPermission: "<red>You don't have permission to execute this command!"
+  reloadSuccess: "<green>The LachShield configuration has been successfully reloaded."
 
 # Ip limit
-ip_limit:
+ipLimit:
   enabled: true
-  max_accounts_per_ip: 3
-  kick_message: "<red>>You have reached the account limit on the server!"
+  maxAccountsPerIp: 3
+  kickMessage: "<red>You have reached the account limit on the server!"
 
 # PreventNetherRoof
-prevent_nether_roof:
+preventNetherRoof:
   enabled: false
-  warning_message: "<red>You cannot enter the Nether roof!"
+  warnMessage: "<red>You cannot enter the Nether roof!"
 
 # Broadcast messages
 broadcast:
   prefix: "<dark_aqua>[<red>Broadcast<dark_aqua>]" # remove the text for no prefix
-  messagecolour: "<gold>"
+  messageColor: "<gold>"
 
 # Kick AFK players after some minutes
 afk:
   enabled: false
-  afk_timeout_minutes: 15
-  kick_message: "<red>You have been disconnected for AFK."
+  timeoutMinutes: 15
+  kickMessage: "<red>You have been disconnected for AFK."
 
 # Avoids other players to see some player data through hacks.
-obfuscate-player-data:
+obfuscatePlayerData:
   enabled: false
-  to-obfuscate:
+  toObfuscate:
     health: true
     ping: true
     stackSize: true

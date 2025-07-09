@@ -1,4 +1,6 @@
-Welcome to the LachShield wiki.
-Here, you will find the docs for LachShield.
+# Welcome to the LachShield wiki
+Here, you can find useful resources on how to use, and config the LachShield plugin.
 
-I recommend getting started [here](https://github.com/LachCrafter/LachShield/wiki/Getting-started).
+## Table of contents:
+1. [Getting started](https://github.com/LachCrafter/LachShield/wiki/Getting_started)
+2. [Configuration](https://github.com/LachCrafter/LachShield/wiki/Configuration)

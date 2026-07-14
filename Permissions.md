@@ -4,5 +4,5 @@ All permissions are listed here:
 | -------------- | ------------------------------------ |
 | Everything     | `lachshield.*` or `lachshield.admin` |
 | Commands       | `lachshield.commands`                |
-| AntiAFK        | `lachshield.antiafk`.                |
+| AntiAFK        | `lachshield.antiafk`                 |
 | AntiNetherRoof | `lachshield.AntiNetherRoof`          |
